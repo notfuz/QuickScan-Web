@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickScan | Fast document scanner for Android and Windows</title>
+<meta name="description" content="QuickScan turns your phone or webcam into a document scanner. No ads, no accounts, no subscriptions. Send scans between your phone and PC over Wi-Fi.">
+<meta name="theme-color" content="#1B1157">
+<meta property="og:type" content="website">
+<meta property="og:title" content="QuickScan, a fast document scanner with no ads">
+<meta property="og:description" content="Scan with your phone or a webcam. Send files between your phone and PC over Wi-Fi. Free, with no ads and no accounts.">
+<meta property="og:url" content="https://quickscan.fuzzyboi.dev/">
+<meta property="og:image" content="https://quickscan.fuzzyboi.dev/assets/shots/review.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4,11l8,-7l8,7M6,10v10h12v-10"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12,3l9,5l-9,5l-9,-5zM3,13l9,5l9,-5"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><path d="M3,5h18v11h-18zM8,20h8M12,16v4"/></symbol>
+    <symbol id="i-transfer" viewBox="0 0 24 24"><path d="M4,8h14l-3,-3M20,16h-14l3,3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12,4v11M7,11l5,5l5,-5M5,20h14"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12,3l8,3v6c0,5 -3.5,8 -8,9c-4.5,-1 -8,-4 -8,-9v-6zM8.5,12l2.5,2.5l4.5,-5"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><path d="M3,12a9,9 0 1,0 18,0a9,9 0 1,0 -18,0M9.5,9.5a2.5,2.5 0 1,1 3.5,2.3c-0.7,0.4 -1,0.9 -1,1.7M12,17v0.01"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4,8h3l1.5,-2h7l1.5,2h3a1,1 0 0 1 1,1v9a1,1 0 0 1 -1,1h-16a1,1 0 0 1 -1,-1v-9a1,1 0 0 1 1,-1zM8.5,13.5a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0"/></symbol>
+    <symbol id="i-pages" viewBox="0 0 24 24"><path d="M8,3h9a1,1 0 0 1 1,1v11a1,1 0 0 1 -1,1h-9a1,1 0 0 1 -1,-1v-11a1,1 0 0 1 1,-1zM3.5,7v12a1,1 0 0 0 1,1h10M10,8h5M10,11.5h5"/></symbol>
+    <symbol id="i-id" viewBox="0 0 24 24"><path d="M3,6h18v12h-18zM7,10.5a2,2 0 1,0 4,0a2,2 0 1,0 -4,0M6.5,15c0.5,-1.5 1.5,-2 2.5,-2s2,0.5 2.5,2M14,10h4M14,13.5h4"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13,3l-8,11h6l-1,7l8,-11h-6z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path d="M3,12a9,9 0 1,0 18,0a9,9 0 1,0 -18,0M12,7v5l3,2"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4,4h6v6h-6zM14,4h6v6h-6zM4,14h6v6h-6zM14,14h2v2h-2zM18,14h2v2M14,18h2M18,18h2v2h-2z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4,7h10M18,7h2M4,17h2M10,17h10M14,5v4M6,15v4"/></symbol>
+    <symbol id="i-crop" viewBox="0 0 24 24"><path d="M7,3v14h14M3,7h14v14"/></symbol>
+    <symbol id="i-contrast" viewBox="0 0 24 24"><path d="M3,12a9,9 0 1,0 18,0a9,9 0 1,0 -18,0M12,3v18M12,3a9,9 0 0 1 0,18z"/></symbol>
+    <symbol id="i-merge" viewBox="0 0 24 24"><path d="M5,4h6v6h-6zM13,14h6v6h-6zM8,10v4a2,2 0 0 0 2,2h3"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M5,5h14M12,5v14M9,19h6"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M3,17c3,-8 5,-8 6,-3s2,2 3,-1s2,-4 4,-2M3,21h18"/></symbol>
+    <symbol id="i-word" viewBox="0 0 24 24"><path d="M6,3h8l4,4v14h-12zM14,3v4h4M9,12h6M9,16h6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3,7a1,1 0 0 1 1,-1h5l2,2h8a1,1 0 0 1 1,1v9a1,1 0 0 1 -1,1h-15a1,1 0 0 1 -1,-1z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M4,10.5a6.5,6.5 0 1,0 13,0a6.5,6.5 0 1,0 -13,0M15.5,15.5l5,5"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12,15V4M8,8l4,-4l4,4M5,13v6a1,1 0 0 0 1,1h12a1,1 0 0 0 1,-1v-6"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><path d="M4,5h16a1,1 0 0 1 1,1v12a1,1 0 0 1 -1,1h-16a1,1 0 0 1 -1,-1v-12a1,1 0 0 1 1,-1zM7,9.5a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0M3,17l5,-5l4,4l3,-3l6,5"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M9,12a3,3 0 1,0 6,0a3,3 0 1,0 -6,0M12,3v3M12,18v3M3,12h3M18,12h3M5.6,5.6l2.1,2.1M16.3,16.3l2.1,2.1M5.6,18.4l2.1,-2.1M16.3,7.7l2.1,-2.1"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M8,3h8a1,1 0 0 1 1,1v16a1,1 0 0 1 -1,1h-8a1,1 0 0 1 -1,-1v-16a1,1 0 0 1 1,-1zM11,18h2"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3,9c5,-4.5 13,-4.5 18,0M6,12.5c3.3,-3 8.7,-3 12,0M9,16c1.7,-1.5 4.3,-1.5 6,0M12,19.5v0.01"/></symbol>
+    <symbol id="i-update" viewBox="0 0 24 24"><path d="M20,12a8,8 0 1,1 -2.3,-5.7M20,4v4h-4"/></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24"><path d="M9,5v0.01M9,12v0.01M9,19v0.01M15,5v0.01M15,12v0.01M15,19v0.01"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6,11h12v9h-12zM8,11v-3a4,4 0 0 1 8,0v3"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24"><path d="M3,12a9,9 0 1,0 18,0a9,9 0 1,0 -18,0M5.6,5.6l12.8,12.8"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M8,8a4,4 0 1,0 8,0a4,4 0 1,0 -8,0M4,20c1,-4 4,-6 8,-6s7,2 8,6M3,3l18,18"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3,9l18,-5l-5,16l-4,-6.5zM12,13.5l9,-9.5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5,7h14M10,7V4h4v3M7,7l1,13h8l1,-13"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8,8l-4,4l4,4M16,8l4,4l-4,4M13.5,5l-3,14"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24"><path d="M5,16a7,7 0 0 1 14,0zM8,5.5l1.5,2.5M16,5.5l-1.5,2.5M9.5,12.5v0.01M14.5,12.5v0.01"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3,5.5l8,-1.2v7.2h-8zM12.5,4.1l8.5,-1.3v8.7h-8.5zM3,12.5h8v7.2l-8,-1.2zM12.5,12.5h8.5v8.7l-8.5,-1.3z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5,12l5,5l9,-10"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4,12a8,8 0 1,0 2.3,-5.7M4,4v4h4"/></symbol>
+  </defs>
+</svg>
+
+<aside class="side" aria-label="Site">
+  <a class="brand" href="#overview">
+    <img src="assets/icon.png" width="40" height="40" alt="">
+    <span>QuickScan</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#overview" data-nav="overview"><svg class="i"><use href="#i-home"/></svg><span>Overview</span></a>
+    <a href="#features" data-nav="features"><svg class="i"><use href="#i-layers"/></svg><span>Features</span></a>
+    <a href="#desktop" data-nav="desktop"><svg class="i"><use href="#i-monitor"/></svg><span>On your PC</span></a>
+    <a href="#transfer" data-nav="transfer"><svg class="i"><use href="#i-transfer"/></svg><span>Phone to PC</span></a>
+    <a href="#download" data-nav="download"><svg class="i"><use href="#i-download"/></svg><span>Download</span></a>
+    <a href="#privacy" data-nav="privacy"><svg class="i"><use href="#i-shield"/></svg><span>Privacy</span></a>
+    <a href="#faq" data-nav="faq"><svg class="i"><use href="#i-help"/></svg><span>Questions</span></a>
+  </nav>
+  <div class="side-foot">
+    <a class="side-cta" href="#download"><svg class="i"><use href="#i-download"/></svg><span>Get QuickScan</span></a>
+    <div class="side-links">
+      <a href="https://github.com/notfuz/QuickScan"><svg class="i"><use href="#i-code"/></svg>Android source</a>
+      <a href="https://github.com/notfuz/QuickScan-Desktop"><svg class="i"><use href="#i-code"/></svg>Windows source</a>
+    </div>
+  </div>
+</aside>
+
+<main>
+
+<section id="overview" class="hero">
+  <div class="hero-copy">
+    <h1>Scan fast.<br>Skip the ads.</h1>
+    <p class="lead">QuickScan turns your phone or a webcam into a document scanner. It finds the page, straightens it and saves a clean PDF. No ads, no accounts, no subscriptions.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://github.com/notfuz/QuickScan/releases/latest" data-dl="android"><svg class="i"><use href="#i-android"/></svg>Download for Android</a>
+      <a class="btn" href="https://github.com/notfuz/QuickScan-Desktop/releases/latest" data-dl="windows"><svg class="i"><use href="#i-windows"/></svg>Download for Windows</a>
+    </div>
+    <ul class="promise">
+      <li><svg class="i"><use href="#i-ban"/></svg>No ads</li>
+      <li><svg class="i"><use href="#i-user"/></svg>No account</li>
+      <li><svg class="i"><use href="#i-plane"/></svg>Works offline</li>
+    </ul>
+  </div>
+
+  <div class="demo" id="demo" aria-label="Animation: a crooked photo of a page is detected and straightened">
+    <div class="desk">
+      <div class="stage">
+        <div class="sheet">
+          <div class="sheet-bar"></div>
+          <div class="sheet-lines">
+            <i style="width:62%"></i><i style="width:48%"></i><i style="width:56%"></i>
+          </div>
+          <div class="sheet-table">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="sheet-total"></div>
+          <b class="dot tl"></b><b class="dot tr"></b><b class="dot br"></b><b class="dot bl"></b>
+        </div>
+      </div>
+      <div class="beam"></div>
+      <div class="chip chip-a"><svg class="i"><use href="#i-crop"/></svg>Finding the edges</div>
+      <div class="chip chip-b"><svg class="i"><use href="#i-check"/></svg>Straightened</div>
+    </div>
+    <button class="replay" id="replay" type="button"><svg class="i"><use href="#i-replay"/></svg>Replay</button>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Everything a scanner should do</h2>
+  <p class="section-lead">The Android app covers the everyday jobs. The last mode you used is remembered.</p>
+
+  <div class="groups">
+    <div class="group">
+      <h3>Capture</h3>
+      <ul class="rows">
+        <li><svg class="i"><use href="#i-camera"/></svg><div><b>Single and batch</b><span>Shoot one page, or keep going and review them together.</span></div></li>
+        <li><svg class="i"><use href="#i-id"/></svg><div><b>ID cards</b><span>Photograph both sides and get them on one A4 page.</span></div></li>
+        <li><svg class="i"><use href="#i-bolt"/></svg><div><b>Auto capture</b><span>Takes the photo for you when the page holds still.</span></div></li>
+        <li><svg class="i"><use href="#i-clock"/></svg><div><b>Timestamp</b><span>Stamps the date and time onto every page.</span></div></li>
+        <li><svg class="i"><use href="#i-qr"/></svg><div><b>QR codes and barcodes</b><span>Read them, then copy the text or open the link.</span></div></li>
+        <li><svg class="i"><use href="#i-sliders"/></svg><div><b>Camera controls</b><span>Torch, quality, a grid and a spirit level to keep the phone flat.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <h3>Clean up</h3>
+      <ul class="rows">
+        <li><svg class="i"><use href="#i-crop"/></svg><div><b>Edge detection</b><span>Finds the page, fixes the camera angle and lets you drag the corners.</span></div></li>
+        <li><svg class="i"><use href="#i-contrast"/></svg><div><b>Filters</b><span>Original, Enhance, Grey, and Black and white.</span></div></li>
+        <li><svg class="i"><use href="#i-merge"/></svg><div><b>Page tools</b><span>Reorder, add and remove pages, or merge scans into one.</span></div></li>
+      </ul>
+
+      <h3>Read and sign</h3>
+      <ul class="rows">
+        <li><svg class="i"><use href="#i-text"/></svg><div><b>Text recognition</b><span>Reads the words on your phone. Search, copy and edit them.</span></div></li>
+        <li><svg class="i"><use href="#i-pen"/></svg><div><b>Signatures</b><span>Draw yours once, then place and resize it on any page.</span></div></li>
+        <li><svg class="i"><use href="#i-word"/></svg><div><b>To Word</b><span>Scan straight into an editable document.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="group wide">
+      <h3>Organise and share</h3>
+      <ul class="rows two">
+        <li><svg class="i"><use href="#i-folder"/></svg><div><b>Library</b><span>Recents, folders and multi-select to share, move or delete.</span></div></li>
+        <li><svg class="i"><use href="#i-search"/></svg><div><b>Search</b><span>Find a scan by its name or by the text inside it.</span></div></li>
+        <li><svg class="i"><use href="#i-share"/></svg><div><b>Export</b><span>PDF, JPG, PNG, plain text and Word.</span></div></li>
+        <li><svg class="i"><use href="#i-image"/></svg><div><b>Import</b><span>Bring in images and PDFs from your gallery or files.</span></div></li>
+        <li><svg class="i"><use href="#i-sun"/></svg><div><b>Light and dark</b><span>Follows your phone setting.</span></div></li>
+        <li><svg class="i"><use href="#i-monitor"/></svg><div><b>Send to your PC</b><span>Pair with QuickScan for Windows and move files over Wi-Fi.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="desktop">
+  <h2>Use a webcam as your scanner</h2>
+  <p class="section-lead">QuickScan for Windows scans with any webcam. It helps when your phone is dead, broken or in another room, and it has the same page detection as the phone app.</p>
+
+  <figure class="shot">
+    <img src="assets/shots/review.webp" width="1920" height="1200" loading="lazy" alt="QuickScan for Windows showing a crooked photo of an invoice with green corner handles, and the straightened result beside it">
+    <figcaption>Drag the corners on the left. The straightened page updates on the right.</figcaption>
+  </figure>
+
+  <ul class="rows two spaced">
+    <li><svg class="i"><use href="#i-camera"/></svg><div><b>Portrait or landscape view</b><span>The camera view is page-shaped by default. Switch to landscape when you need it.</span></div></li>
+    <li><svg class="i"><use href="#i-bolt"/></svg><div><b>Auto capture</b><span>Single, batch, ID card and text modes, with the photo taken when the page is steady.</span></div></li>
+    <li><svg class="i"><use href="#i-text"/></svg><div><b>Offline text recognition</b><span>Reads English text without sending anything anywhere.</span></div></li>
+    <li><svg class="i"><use href="#i-share"/></svg><div><b>Export anywhere</b><span>PDF, Word, JPG, PNG and plain text.</span></div></li>
+    <li><svg class="i"><use href="#i-folder"/></svg><div><b>Saved in Documents</b><span>Every scan is also a PDF in Documents, QuickScan, Scans.</span></div></li>
+    <li><svg class="i"><use href="#i-drag"/></svg><div><b>Drag into email</b><span>Drag a scan from the app straight into Gmail, Outlook or a folder.</span></div></li>
+    <li><svg class="i"><use href="#i-update"/></svg><div><b>Updates itself</b><span>Optional automatic updates from GitHub, switched off in Settings if you prefer.</span></div></li>
+    <li><svg class="i"><use href="#i-trash"/></svg><div><b>Easy to remove</b><span>Installs for one user or everyone, and comes with an uninstaller.</span></div></li>
+  </ul>
+
+  <figure class="shot">
+    <img src="assets/shots/library.webp" width="1920" height="1200" loading="lazy" alt="The QuickScan for Windows library showing six scanned documents as thumbnails">
+    <figcaption>Your library, with search across names and recognised text.</figcaption>
+  </figure>
+</section>
+
+<section id="transfer">
+  <h2>Move files between phone and PC</h2>
+  <p class="section-lead">Pair once, then send files in both directions over your own Wi-Fi. Nothing goes through the internet or a server.</p>
+
+  <ol class="steps">
+    <li><span class="n">1</span><div><b>Install both apps</b><p>Get QuickScan on your phone and on your computer.</p></div></li>
+    <li><span class="n">2</span><div><b>Show the pairing code</b><p>On the PC, open Transfer and choose Show pairing code.</p></div></li>
+    <li><span class="n">3</span><div><b>Scan it with your phone</b><p>On the phone, open Tools, then Computer, and scan the code. Both devices must be on the same Wi-Fi.</p></div></li>
+    <li><span class="n">4</span><div><b>Send files</b><p>Send scans from the phone with one tap, queue files from the PC, or let new scans copy over on their own.</p></div></li>
+  </ol>
+
+  <figure class="shot">
+    <img src="assets/shots/transfer.webp" width="1920" height="1200" loading="lazy" alt="The Transfer page in QuickScan for Windows with a pairing QR code, a paired phone and files received from it">
+    <figcaption>The Transfer page, with a paired phone and files that arrived from it.</figcaption>
+  </figure>
+
+  <div class="notes">
+    <div><svg class="i"><use href="#i-wifi"/></svg><p><b>Automatic catch-up.</b> When your phone has new scans the PC does not have, the PC asks if it should copy them across. You can turn that on or off in Settings.</p></div>
+    <div><svg class="i"><use href="#i-phone"/></svg><p><b>The phone app needs to be open.</b> Files move while QuickScan is open on the phone, and the PC picks them up within a few seconds.</p></div>
+    <div><svg class="i"><use href="#i-lock"/></svg><p><b>Local, but not encrypted.</b> Transfers stay on your network and are not encrypted, so pair on a network you trust.</p></div>
+  </div>
+</section>
+
+<section id="download">
+  <h2>Download</h2>
+  <p class="section-lead">Both apps are free. Downloads come straight from GitHub Releases.</p>
+
+  <div class="dl-grid">
+    <div class="dl">
+      <div class="dl-head"><svg class="i big"><use href="#i-android"/></svg><div><h3>Android</h3><p class="ver" data-ver="android">Latest release</p></div></div>
+      <a class="btn primary full" href="https://github.com/notfuz/QuickScan/releases/latest" data-dl="android"><svg class="i"><use href="#i-download"/></svg>Download the APK <span class="size" data-size="android"></span></a>
+      <ol class="how">
+        <li>Open the download on your phone.</li>
+        <li>If Android asks, allow installs from your browser.</li>
+        <li>Open the file and tap Install.</li>
+      </ol>
+      <p class="req">Needs Android 7.0 or newer on an ARM device.</p>
+    </div>
+
+    <div class="dl">
+      <div class="dl-head"><svg class="i big"><use href="#i-windows"/></svg><div><h3>Windows</h3><p class="ver" data-ver="windows">Latest release</p></div></div>
+      <a class="btn primary full" href="https://github.com/notfuz/QuickScan-Desktop/releases/latest" data-dl="windows"><svg class="i"><use href="#i-download"/></svg>Download the installer <span class="size" data-size="windows"></span></a>
+      <ol class="how">
+        <li>Run the installer.</li>
+        <li>If Windows shows a blue warning, choose More info, then Run anyway.</li>
+        <li>Pick Only me, or Anyone using this computer.</li>
+        <li>Allow QuickScan through the firewall on private networks if asked.</li>
+      </ol>
+      <p class="req">Needs 64-bit Windows 10 or newer. The installer is not code signed yet, which is why Windows warns.</p>
+    </div>
+  </div>
+
+  <p class="small-link"><a href="https://github.com/notfuz/QuickScan/releases">All Android releases</a> and <a href="https://github.com/notfuz/QuickScan-Desktop/releases">all Windows releases</a>.</p>
+</section>
+
+<section id="privacy">
+  <h2>Your scans stay with you</h2>
+  <ul class="rows two spaced">
+    <li><svg class="i"><use href="#i-ban"/></svg><div><b>No ads or tracking</b><span>No ads, no analytics and no account system.</span></div></li>
+    <li><svg class="i"><use href="#i-phone"/></svg><div><b>Done on your device</b><span>Scanning and text recognition happen on your phone or PC, not on a server.</span></div></li>
+    <li><svg class="i"><use href="#i-wifi"/></svg><div><b>One network feature</b><span>The only network use is the optional phone to PC transfer, directly on your Wi-Fi.</span></div></li>
+    <li><svg class="i"><use href="#i-share"/></svg><div><b>Export before you uninstall</b><span>Removing the Android app can delete its scans, so export anything important first.</span></div></li>
+  </ul>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Is it really free?</summary><p>Yes. There are no ads, no subscription and no locked features.</p></details>
+    <details><summary>Does it work on iPhone or Mac?</summary><p>Not yet. QuickScan is available for Android and Windows. macOS and Linux versions are planned.</p></details>
+    <details><summary>Does it need the internet?</summary><p>No. Scanning, editing and text recognition all work offline. Only the optional phone to PC transfer uses a network, and that is your own Wi-Fi.</p></details>
+    <details><summary>Why does Windows warn me when I install?</summary><p>The installer is not code signed yet, so Windows shows an unknown publisher warning. Choose More info, then Run anyway.</p></details>
+    <details><summary>Why do I have to allow installs on Android?</summary><p>The app is not on an app store. You download the APK from GitHub Releases, and Android asks before installing apps from your browser.</p></details>
+    <details><summary>Which languages can it read?</summary><p>Text recognition reads Latin alphabet text, such as English, Spanish and French.</p></details>
+    <details><summary>How do I update?</summary><p>QuickScan for Windows can update itself, or you can turn that off in Settings and use the Update button when it appears. On Android, download the newer APK from the releases page and install it over the old one.</p></details>
+    <details><summary>Where are my scans kept?</summary><p>On Android, in the app's private storage. On Windows, in the app library, and every scan also gets a PDF in Documents, QuickScan, Scans.</p></details>
+  </div>
+</section>
+
+<footer>
+  <p>QuickScan is made by notfuz. The Android app uses the MIT license.</p>
+  <p><a href="https://github.com/notfuz/QuickScan">Android on GitHub</a> and <a href="https://github.com/notfuz/QuickScan-Desktop">Windows on GitHub</a>.</p>
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
