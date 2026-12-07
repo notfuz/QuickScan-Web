@@ -21,14 +21,6 @@
   pick();
 })();
 
-// Hero animation: plays once on load, and again on request.
-(() => {
-  const demo = document.getElementById('demo');
-  const play = () => { demo.classList.remove('play'); void demo.offsetWidth; demo.classList.add('play'); };
-  document.getElementById('replay').addEventListener('click', play);
-  setTimeout(play, 350);
-})();
-
 // Point the download buttons at the newest release files. If GitHub cannot be reached
 // the buttons keep their link to the releases page.
 (() => {
