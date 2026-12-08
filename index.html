@@ -196,7 +196,7 @@ saved <span class="hl">Invoice 0412.pdf</span>
 
 <section id="download">
   <h2>Download</h2>
-  <p class="sub">Both are free. Files come straight from GitHub Releases.</p>
+  <p class="sub">All of them are free. Files come straight from GitHub Releases.</p>
 
   <div class="dl-grid">
     <div class="dl">
@@ -221,6 +221,21 @@ saved <span class="hl">Invoice 0412.pdf</span>
       <p class="req">64-bit Windows 10 or newer. The installer is not code signed yet, which is why Windows warns.</p>
     </div>
   </div>
+  <div class="dl exp">
+    <h3>Linux and Mac <span class="ver" data-ver="linux"></span></h3>
+    <p class="req">Experimental. These builds are made automatically and have not been tested on real Linux or Mac computers yet. If something breaks, please <a href="https://github.com/notfuz/QuickScan-Desktop/issues">open an issue on GitHub</a>.</p>
+    <div class="dl-row">
+      <a class="btn" href="https://github.com/notfuz/QuickScan-Desktop/releases/latest" data-dl="linux-appimage"><svg class="i"><use href="#i-download"/></svg>Linux AppImage</a>
+      <a class="btn" href="https://github.com/notfuz/QuickScan-Desktop/releases/latest" data-dl="linux-deb"><svg class="i"><use href="#i-download"/></svg>Linux .deb</a>
+      <a class="btn" href="https://github.com/notfuz/QuickScan-Desktop/releases/latest" data-dl="mac-arm"><svg class="i"><use href="#i-download"/></svg>Mac, Apple chip</a>
+      <a class="btn" href="https://github.com/notfuz/QuickScan-Desktop/releases/latest" data-dl="mac-intel"><svg class="i"><use href="#i-download"/></svg>Mac, Intel</a>
+    </div>
+    <ol class="how">
+      <li>Linux AppImage: make the file executable, then run it. It can update itself.</li>
+      <li>Linux .deb: install with your package manager. It tells you when a new version is out, but does not update itself.</li>
+      <li>Mac: open the .dmg and drag QuickScan to Applications. The app is not signed, so macOS blocks it at first. Open System Settings, Privacy and Security, and press Open Anyway.</li>
+    </ol>
+  </div>
   <p class="more"><a href="https://github.com/notfuz/QuickScan/releases">All Android releases</a> and <a href="https://github.com/notfuz/QuickScan-Desktop/releases">all Windows releases</a>.</p>
 </section>
 
@@ -230,7 +245,7 @@ saved <span class="hl">Invoice 0412.pdf</span>
     <details><summary>Is it really free?</summary><p>Yes. No ads, no subscription, no locked features.</p></details>
     <details><summary>What data do you collect?</summary><p>None. There is no account, no analytics and no tracking. Scanning and text recognition happen on your device. The only network feature is the optional phone to PC transfer, directly on your Wi-Fi.</p></details>
     <details><summary>Does it need the internet?</summary><p>No. Everything works offline.</p></details>
-    <details><summary>iPhone or Mac?</summary><p>Not yet. It is on Android and Windows. macOS and Linux are planned.</p></details>
+    <details><summary>iPhone or Mac?</summary><p>Not on iPhone. There are experimental builds for Mac and Linux, which have not been tested on real machines yet. Please report problems on GitHub.</p></details>
     <details><summary>Why does Windows warn me?</summary><p>The installer is not code signed yet, so Windows shows an unknown publisher warning. Press More info, then Run anyway.</p></details>
     <details><summary>Why do I have to allow installs on Android?</summary><p>The app is not on an app store. You get the APK from GitHub Releases, and Android asks before installing apps from your browser.</p></details>
     <details><summary>Which languages can it read?</summary><p>Latin alphabet text, such as English, Spanish and French.</p></details>

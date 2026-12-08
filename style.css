@@ -161,3 +161,6 @@ footer p { margin: 0; }
   .cta-row .btn { width: 100%; justify-content: center; }
   .log pre { font-size: 12.5px; }
 }
+
+.dl.exp { margin-top: 24px; }
+.dl-row { display: flex; flex-wrap: wrap; gap: 12px; }
